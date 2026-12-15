@@ -1331,3 +1331,13 @@ hr {
 
 /* Home: line up the Contact heading and divider with Hello! */
 @media (min-width: 769px) { .contact-section { margin-top: -2rem; } }
+
+/* Home: header photo tinted navy */
+.header { background: #001E44; }
+.header-background .background-image { filter: grayscale(1) contrast(1.1); opacity: .14; object-position: center 60%; }
+.header-overlay { background: none; }
+
+/* Home: Research and Work photos move slightly on hover */
+.explore-card img { transition: transform .35s ease, box-shadow .35s ease; }
+.explore-card:hover img, .explore-card:focus-visible img { transform: rotate(-1.5deg) scale(1.02); box-shadow: 0 12px 28px rgba(0, 30, 68, .2); }
+@media (prefers-reduced-motion: reduce) { .explore-card img { transition: none; } }
